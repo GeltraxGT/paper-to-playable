@@ -445,9 +445,16 @@ class TestGallery(unittest.TestCase):
             for item in demo["evidence"]:
                 for key in ("cue", "quote", "section"):
                     self.assertIn(key, item)
-            # Shipped entries are samples and must say so honestly.
-            self.assertTrue(demo["slug"].startswith("sample-"))
-            self.assertIn("Sample", demo["paper_title"])
+            # Entries are either honest samples or real generated demos:
+            # real entries must cite a paper URL and point at a demo
+            # that actually exists in the repo.
+            if demo["slug"].startswith("sample-"):
+                self.assertIn("Sample", demo["paper_title"])
+            else:
+                self.assertTrue(demo["paper_url"].startswith("https://"))
+                demo_file = (REPO_ROOT / "web" / demo["demo_path"]).resolve()
+                self.assertTrue(demo_file.is_file(),
+                                f"demo_path missing on disk: {demo['demo_path']}")
 
     def test_gallery_page_fetches_json_with_honest_states(self):
         html = (REPO_ROOT / "web" / "index.html").read_text(encoding="utf-8")

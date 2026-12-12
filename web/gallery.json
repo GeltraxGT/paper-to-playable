@@ -1,61 +1,130 @@
 {
-    "demos": [
+  "demos": [
+    {
+      "slug": "scalable-kmeans-plus-plus",
+      "paper_title": "Scalable K-Means++",
+      "authors": [
+        "Bahman Bahmani",
+        "Benjamin Moseley",
+        "Andrea Vattani",
+        "Ravi Kumar",
+        "Sergei Vassilvitskii"
+      ],
+      "paper_url": "https://arxiv.org/abs/1203.6402",
+      "family": "kmeans",
+      "family_name": "K-Means Clustering",
+      "confidence": 0.778,
+      "evidence": [
         {
-            "authors": [
-                "Sample Author"
-            ],
-            "confidence": 0.92,
-            "demo_path": "",
-            "evidence": [
-                {
-                    "cue": "sample cue",
-                    "quote": "Sample evidence quote \u2014 placeholder text, not quoted from any real paper.",
-                    "section": "Sample"
-                }
-            ],
-            "family": "kmeans",
-            "family_name": "K-Means Clustering",
-            "paper_title": "Sample entry \u2014 placeholder for a real K-Means paper (not a real citation)",
-            "paper_url": "",
-            "parameters": {
-                "k": {
-                    "quote": null,
-                    "source": "default",
-                    "value": 4
-                },
-                "max_iter": {
-                    "quote": null,
-                    "source": "default",
-                    "value": 100
-                }
-            },
-            "slug": "sample-kmeans"
+          "cue": "k-means",
+          "quote": "Over half a century old and showing no signs of aging, k-means remains one of the most popular data processing algorithms.",
+          "section": "Abstract"
+        }
+      ],
+      "parameters": {
+        "k": {
+          "value": 4,
+          "source": "default"
+        },
+        "points": {
+          "value": 220,
+          "source": "default"
+        },
+        "max_iterations": {
+          "value": 60,
+          "source": "default"
+        }
+      },
+      "demo_path": "../demos/scalable-kmeans-plus-plus/index.html"
+    },
+    {
+      "slug": "multiplex-pagerank",
+      "paper_title": "Multiplex PageRank",
+      "authors": [
+        "Arda Halu",
+        "Raul J. Mondragon",
+        "Pietro Panzarasa",
+        "Ginestra Bianconi"
+      ],
+      "paper_url": "https://arxiv.org/abs/1306.3576",
+      "family": "pagerank",
+      "family_name": "PageRank",
+      "confidence": 0.843,
+      "evidence": [
+        {
+          "cue": "PageRank",
+          "quote": "Multiplex PageRank",
+          "section": "Body"
         },
         {
-            "authors": [
-                "Sample Author"
-            ],
-            "confidence": 0.88,
-            "demo_path": "",
-            "evidence": [
-                {
-                    "cue": "sample cue",
-                    "quote": "Sample evidence quote \u2014 placeholder text, not quoted from any real paper.",
-                    "section": "Sample"
-                }
-            ],
-            "family": "boids",
-            "family_name": "Boids Flocking",
-            "paper_title": "Sample entry \u2014 placeholder for a real Boids paper (not a real citation)",
-            "paper_url": "",
-            "parameters": {
-                "num_boids": {
-                    "quote": null,
-                    "source": "default",
-                    "value": 60
-                }
-            },
-            "slug": "sample-boids"
+          "cue": "damping factor",
+          "quote": "of the adjacency matrix that are equal to one if node jj points to node ii and zero otherwise, gj=max\u2061(1,kjout)=max\u2061(1,\u2211rAr\u200bj)g_{j}=\\max(1,k^{\\rm out}_{j})=\\max(1,\\sum_{r}A_{rj}), and \u03b1A>0{\\alpha_{A}}>0 is called the damping factor",
+          "section": "Results"
         }
-    ]
+      ],
+      "parameters": {
+        "damping": {
+          "value": 0.85,
+          "source": "default"
+        },
+        "node_count": {
+          "value": 14,
+          "source": "default"
+        },
+        "max_iterations": {
+          "value": 80,
+          "source": "default"
+        }
+      },
+      "demo_path": "../demos/multiplex-pagerank/index.html"
+    },
+    {
+      "slug": "boids-anisotropy-flocks",
+      "paper_title": "Numerical study on the emergence of anisotropy in artificial flocks: A BOIDS modeling and simulations of empirical findings",
+      "authors": [
+        "Motohiro Makiguchi",
+        "Jun-ichi Inoue"
+      ],
+      "paper_url": "https://arxiv.org/abs/1004.3837",
+      "family": "boids",
+      "family_name": "Boids Flocking",
+      "confidence": 0.865,
+      "evidence": [
+        {
+          "cue": "boids",
+          "quote": "In this paper, we show that this empirical evidence in real flocks, namely, the structure of anisotropy also emerges in an artificial flock simulation based on the BOIDS by Reynolds [Computer Graphics 21, pp.",
+          "section": "Numerical study on the emergence of anisotropy in artificial flocks: A BOIDS modeling and simulations of empirical findings"
+        },
+        {
+          "cue": "Reynolds",
+          "quote": "In this paper, we show that this empirical evidence in real flocks, namely, the structure of anisotropy also emerges in an artificial flock simulation based on the BOIDS by Reynolds [Computer Graphics 21, pp.",
+          "section": "Numerical study on the emergence of anisotropy in artificial flocks: A BOIDS modeling and simulations of empirical findings"
+        },
+        {
+          "cue": "cohesion",
+          "quote": "We numerically find that appropriate combinations of the weights for just only three essential factors of the BOIDS, namely, \u2018Cohesion\u2019, \u2018Alignment\u2019 and \u2018Separation\u2019 lead to a strong anisotropy in the flock.",
+          "section": "Numerical study on the emergence of anisotropy in artificial flocks: A BOIDS modeling and simulations of empirical findings"
+        }
+      ],
+      "parameters": {
+        "count": {
+          "value": 90,
+          "source": "default"
+        },
+        "perception_radius": {
+          "value": 55,
+          "source": "default"
+        },
+        "max_speed": {
+          "value": 3.2,
+          "source": "default"
+        },
+        "separation_weight": {
+          "value": 1.4,
+          "source": "default"
+        }
+      },
+      "demo_path": "../demos/boids-anisotropy-flocks/index.html"
+    }
+  ]
 }
