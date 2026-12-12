@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+"""Executable launcher for the Paper-to-Playable CLI.
+
+Lives in bin/ rather than the repo root because a root file named
+``playable`` cannot coexist with the ``playable/`` package directory.
+Run as ``./bin/playable <paper>`` from the repo root, or put bin/ on
+PATH. ``python3 -m playable`` from the repo root works too.
+"""
+
+import os
+import sys
+
+# Make the repo root (parent of bin/) importable regardless of the
+# caller's working directory, so `playable` resolves to the package.
+sys.path.insert(
+    0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+)
+
+from playable.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main())

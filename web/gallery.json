@@ -1,0 +1,61 @@
+{
+    "demos": [
+        {
+            "authors": [
+                "Sample Author"
+            ],
+            "confidence": 0.92,
+            "demo_path": "",
+            "evidence": [
+                {
+                    "cue": "sample cue",
+                    "quote": "Sample evidence quote \u2014 placeholder text, not quoted from any real paper.",
+                    "section": "Sample"
+                }
+            ],
+            "family": "kmeans",
+            "family_name": "K-Means Clustering",
+            "paper_title": "Sample entry \u2014 placeholder for a real K-Means paper (not a real citation)",
+            "paper_url": "",
+            "parameters": {
+                "k": {
+                    "quote": null,
+                    "source": "default",
+                    "value": 4
+                },
+                "max_iter": {
+                    "quote": null,
+                    "source": "default",
+                    "value": 100
+                }
+            },
+            "slug": "sample-kmeans"
+        },
+        {
+            "authors": [
+                "Sample Author"
+            ],
+            "confidence": 0.88,
+            "demo_path": "",
+            "evidence": [
+                {
+                    "cue": "sample cue",
+                    "quote": "Sample evidence quote \u2014 placeholder text, not quoted from any real paper.",
+                    "section": "Sample"
+                }
+            ],
+            "family": "boids",
+            "family_name": "Boids Flocking",
+            "paper_title": "Sample entry \u2014 placeholder for a real Boids paper (not a real citation)",
+            "paper_url": "",
+            "parameters": {
+                "num_boids": {
+                    "quote": null,
+                    "source": "default",
+                    "value": 60
+                }
+            },
+            "slug": "sample-boids"
+        }
+    ]
+}
