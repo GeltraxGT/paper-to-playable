@@ -136,8 +136,9 @@ playable <paper-file|arxiv-id> [--out DIR] [--dry-run] [--family ID]
   used to suggest a family for refused papers; off by default, labelled
   in output, never required. (Stub-level is fine; must not break offline.)
 
-Entry points: `python3 -m playable` and a root `playable` script file.
-Worker C owns `playable/__main__.py` and the root script.
+Entry points: `python3 -m playable` and `bin/playable` (a root `playable`
+script cannot coexist with the `playable/` package directory).
+Worker C owns `playable/__main__.py` and `bin/playable`.
 
 ## Rules for all slices
 
